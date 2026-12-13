@@ -1,0 +1,7 @@
+{
+  "name": "Mandapa: Quest for the Amrita Kalasha",
+  "description": "A cinematic 2D mythical puzzle game set in an ancient ruined Hindu temple, guided by a celestial spirit to restore the sacred Amrita Kalasha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
